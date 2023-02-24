@@ -20,5 +20,20 @@ return Upper < cString > string Alpha
 **hb_AsciiUpper() ➜ Upper**  
 return if < cString > string is Upper
 
+**hb_AsciiIsAlpha() ➜ lIsAlpha**  
+return if < cString > string is Alpha
+
+hb_cwd([<cNewDir>]) ➜ cCurrentDir|PrevDir
+Get/Set the Current Working Directory.
+If a <cNewDir> argument has been passed, the function attempts to set it as (current) working directory. Whether the new working directory setting was successful or not, can be checked either by using FError():
+
+      cOldPath := hb_cwd( cNewPath )
+      IF FError() != 0
+         ? "Cannot set working directory to " + cNewPath
+      ELSE
+         ? "Working directory changed from " + cOldPath + " to " + cNewPath
+      ENDIF
+or by using hb_cwd() itself: 😉
+
 
 
