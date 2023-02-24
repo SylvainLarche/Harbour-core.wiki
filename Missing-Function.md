@@ -4,3 +4,4 @@ Worth noting that the returned value is identical to that of CDoW() but the late
 
 **hb_AsciiIsAlpha() ➜ lIsAlpha**
 return if < cString > string is Alpha
+
