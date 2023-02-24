@@ -27,9 +27,47 @@ return if < cString > string is Alpha
 
 * **hb_ColorToN() ➜ ?**
 
-    > This is a test for code section  
-    > with multiple lines  
-    > see if it works  
+    This is a test for code section  
+    with multiple lines  
+    see if it works  
+
+ hb_DisableWaitLocks()
+ hb_DynCall()
+ hb_FIsDevice()
+   hb_FLink()
+   hb_FLinkRead()
+   hb_FLinkSym()
+hb_FSetDevMode()
+
+hb_gfxPrimitive()
+   hb_gfxText()
+
+hb_HMAC_SHA1()
+   hb_HMAC_SHA224()
+   hb_HMAC_SHA256()
+   hb_HMAC_SHA384()
+   hb_HMAC_SHA512()
+
+hb_i18n_AddText()
+   hb_i18n_Check()
+   hb_i18n_Codepage()
+   hb_i18n_Create()
+   hb_i18n_Description()
+   hb_i18n_gettext()
+   hb_i18n_gettext_strict()
+   hb_i18n_HeaderSize()
+   hb_i18n_LoadPOT()
+   hb_i18n_ngettext()
+   hb_i18n_ngettext_strict()
+   hb_i18n_PluralForm()
+   hb_i18n_RestoreTable()
+   hb_i18n_SavePOT()
+   hb_i18n_SaveTable()
+   hb_i18n_Set()
+
+
+
+
 
 
 
