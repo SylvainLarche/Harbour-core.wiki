@@ -25,11 +25,11 @@ return if < cString > string is Alpha
 
 * **hb_ClrArea() ➜ ?**
 
-* **hb_ColorToN() ➜ ?
+* **hb_ColorToN() ➜ ?**
 
->      THis is a test for code section  
->      with multiple lines  
->      see if it works  
+    > This is a test for code section  
+    > with multiple lines  
+    > see if it works  
 
 
 
