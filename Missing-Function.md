@@ -33,6 +33,7 @@ If a <cNewDir> argument has been passed, the function attempts to set it as (cur
       ELSE
          ? "Working directory changed from " + cOldPath + " to " + cNewPath
       ENDIF
+
 or by using hb_cwd() itself: 😉
 
 
