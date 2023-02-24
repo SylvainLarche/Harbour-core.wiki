@@ -5,3 +5,20 @@ Worth noting that the returned value is identical to that of CDoW() but the late
 **hb_AsciiIsAlpha() ➜ lIsAlpha**  
 return if < cString > string is Alpha
 
+**hb_AsciiIsDigit() ➜ lIsDigit**  
+return if < cString > string is Digit
+
+**hb_AsciiIsLower() ➜ lIslower**  
+return if < cString > string is Lower
+
+**hb_AsciiIsUpper() ➜ lIsUpper**  
+return if < cString > string is Upper
+
+**hb_AsciiLower() ➜ cLower**  
+return Upper < cString > string Alpha
+
+**hb_AsciiUpper() ➜ Upper**  
+return if < cString > string is Upper
+
+
+
