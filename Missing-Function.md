@@ -88,3 +88,16 @@ return if < cString > string is Alpha
 * **hb_traceMode()  ➜ ?**
 * **hb_traceState()  ➜ ?**
 * **hb_traceString()  ➜ ?**
+
+* **hb_FAtEof()  ➜ ?**
+* **hb_FGoBottom()  ➜ ?**
+* **hb_FGoto()  ➜ ?**
+* **hb_FGoTop()  ➜ ?**
+* **hb_FInfo()  ➜ ?**
+* **hb_FLastRec()  ➜ ?**
+* **hb_FReadAndSkip()  ➜ ?**
+* **hb_FReadLn()  ➜ ?**
+* **hb_FRecNo()  ➜ ?**
+* **hb_FSelect()  ➜ ?**
+* **hb_FSkip()  ➜ ?**
+* **hb_FUse()  ➜ ?**
