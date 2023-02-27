@@ -32,7 +32,9 @@ _and Minigui\samples\advanced\HaruPDF_
 
 * **hb_zebra_destroy() ➜**  
 
-* **hb_zebra_draw() ➜**  
+* **hb_zebra_draw( _< hZebra >, < bCodeBlock >, < nRow >, < nCol >, < nLineWidth >, < nLineHeight >, < nFlags > _ ) ➜**  
+Draw Code using Handle of BarCode <hZebra> 
+
 
 * **hb_zebra_getcode( _< hZebra >_ ) ➜ cCode**  
 
