@@ -1,3 +1,5 @@
+# **File reading using TFileRead class  **
+
     cFile := "UPCSPEC.CSV"
     oFile := TFileRead():New( cFile )
     oFile:Open()
