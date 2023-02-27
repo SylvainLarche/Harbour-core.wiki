@@ -1,6 +1,9 @@
 ## File reading using TFileRead Class
+    LOCAL cFile AS STRING := "UPCSPEC.CSV"
+    LOCAL oFile AS OBJECT
+    LOCAL nLine AS NUMERIC 
+    LOCAL a
 
-    cFile := "UPCSPEC.CSV"
     oFile := TFileRead():New( cFile )
     oFile:Open()
       
@@ -15,11 +18,14 @@
              // READ 1 LINE OF THE CSV FILE         
              cLine := HB_Utf8ToStr( oFile:ReadLine() )
              
-             aAdd( baUPCSpecial, cLine )
-             LogInfo( "  " + cLine + CRLF )
+             aAdd( aResult, cLine )
              
              nLine++
          ENDDO 
              
          oFile:Close()
     ENDIF
+
+    MsgInfo( "Number of line in CSV is " + AllTrim( Str( nLine, 8, 0 ) )
+
+## Another example
