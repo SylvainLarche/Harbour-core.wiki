@@ -1,4 +1,4 @@
-## File reading using TFileRead Class
+## Reading File in UTF8 format using TFileRead Class
     LOCAL cFile AS STRING := "UPCSPEC.CSV"
     LOCAL oFile AS OBJECT
     LOCAL nLine AS NUMERIC 
