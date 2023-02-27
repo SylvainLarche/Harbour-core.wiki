@@ -1,6 +1,6 @@
 _See sample in Minigui\samples\advanced\HMG_Zebra_
 
-* **hb_zebra_create_codabar() ➜**
+* **hb_zebra_create_codabar( _<cCode>, <nFlags>_ ) ➜**
 * **hb_zebra_create_code11() ➜**
 * **hb_zebra_create_code128() ➜**
 * **hb_zebra_create_code39() ➜**
