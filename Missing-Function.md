@@ -125,3 +125,13 @@ return if < cString > string is Alpha
 * **hb_inetGetHosts()  ➜ ?**  
 * **hb_inetSetRcvBufSize()  ➜ ?**  
 * **hb_inetSetSndBufSize()  ➜ ?**  
+
+# **Ord* Function**  
+
+* **ordBagClear()  ➜ ?**  
+* **ordBagExt()  ➜ ?**  
+* **ordBagName()  ➜ ?**  
+* **ordCustom()  ➜ ?**  
+* **ordFindRec()  ➜ ?**  
+* **ordFor()  ➜ ?**  
+* **ordScope()  ➜ ?**  
