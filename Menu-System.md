@@ -1,5 +1,5 @@
-# **Menu System** 
+# **Menu System**  
 
 * **MenuModal()  ➜ ?**  
-* **IsQuick( oMenu, nKey, /* @ */ nID )  ➜ ?**  
-* **IsShortcut( oMenu, nKey, /* @ */ nID )  ➜ ?**  
+* **IsQuick( oMenu, nKey, /\* @\*/ nID )  ➜ ?**  
+* **IsShortcut( oMenu, nKey, /\* @\*/ nID )  ➜ ?**  
