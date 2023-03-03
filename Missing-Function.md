@@ -101,3 +101,17 @@ return if < cString > string is Alpha
 * **hb_FSelect()  ➜ ?**
 * **hb_FSkip()  ➜ ?**
 * **hb_FUse()  ➜ ?**
+
+
+* **hb_inetConnect()  ➜ ?**
+* **hb_inetConnectIP()  ➜ ?**
+* **hb_inetCRLF()  ➜ ?**
+* **hb_inetDataReady()  ➜ ?**
+* **hb_inetDGram()  ➜ ?**
+* **hb_inetDGramBind()  ➜ ?**
+* **hb_inetDGramRecv()  ➜ ?**
+* **hb_inetDGramSend()  ➜ ?**
+* **hb_inetGetAlias()  ➜ ?**
+* **hb_inetGetHosts()  ➜ ?**
+* **hb_inetSetRcvBufSize()  ➜ ?**
+* **hb_inetSetSndBufSize()  ➜ ?**
