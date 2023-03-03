@@ -40,11 +40,16 @@ return if < cString > string is Alpha
 * **hb_FSetDevMode()  ➜ ?**
 * **hb_gfxPrimitive()  ➜ ?**
 * **hb_gfxText()  ➜ ?**
+
+# **HMAC Function**  
+
 * **hb_HMAC_SHA1()  ➜ ?**
 * **hb_HMAC_SHA224()  ➜ ?**
 * **hb_HMAC_SHA256()  ➜ ?**
 * **hb_HMAC_SHA384()  ➜ ?**
 * **hb_HMAC_SHA512()  ➜ ?**
+
+# **i18n Function** 
 * **hb_i18n_AddText()  ➜ ?**
 * **hb_i18n_Check()  ➜ ?**
 * **hb_i18n_Codepage()  ➜ ?**
@@ -60,58 +65,63 @@ return if < cString > string is Alpha
 * **hb_i18n_RestoreTable()  ➜ ?**
 * **hb_i18n_SavePOT()  ➜ ?**
 * **hb_i18n_SaveTable()  ➜ ?**
-* **hb_i18n_Set()  ➜ ?**
-* **hb_lppCreate()  ➜ ?**
-* **hb_lppDestroy()  ➜ ?**
-* **hb_lppError()  ➜ ?**
-* **hb_lppRecv()  ➜ ?**
-* **hb_lppRecvLen()  ➜ ?**
-* **hb_lppSend()  ➜ ?**
-* **hb_lppSendLen()  ➜ ?**
-* **hb_lppSetLimit()  ➜ ?**
-* **hb_matherBlock()  ➜ ?**
-* **hb_matherMode()  ➜ ?**
-* **hb_MGetBounds()  ➜ ?**
-* **hb_MilliSeconds()  ➜ ?**
-* **hb_MMiddleDown()  ➜ ?**
-* **hb_mutexQueueInfo()  ➜ ?**
-* **hb_NToColor()  ➜ ?**
-* **hb_OEMToANSI()  ➜ ?**
-* **hb_PopupMenu()  ➜ ?**
-* **hb_rddGetTempAlias()  ➜ ?**
-* **hb_traceFile()  ➜ ?**
-* **hb_traceFlush()  ➜ ?**
-* **hb_traceLevel()  ➜ ?**
-* **hb_traceLog()  ➜ ?**
-* **hb_traceLogAt()  ➜ ?**
-* **hb_traceLogLevel()  ➜ ?**
-* **hb_traceMode()  ➜ ?**
-* **hb_traceState()  ➜ ?**
-* **hb_traceString()  ➜ ?**
+* **hb_i18n_Set()  ➜ ?**  
 
-* **hb_FAtEof()  ➜ ?**
-* **hb_FGoBottom()  ➜ ?**
-* **hb_FGoto()  ➜ ?**
-* **hb_FGoTop()  ➜ ?**
-* **hb_FInfo()  ➜ ?**
-* **hb_FLastRec()  ➜ ?**
-* **hb_FReadAndSkip()  ➜ ?**
-* **hb_FReadLn()  ➜ ?**
-* **hb_FRecNo()  ➜ ?**
-* **hb_FSelect()  ➜ ?**
-* **hb_FSkip()  ➜ ?**
-* **hb_FUse()  ➜ ?**
+# **LPP Function**
 
+* **hb_lppCreate()  ➜ ?**  
+* **hb_lppDestroy()  ➜ ?**  
+* **hb_lppError()  ➜ ?**  
+* **hb_lppRecv()  ➜ ?**  
+* **hb_lppRecvLen()  ➜ ?**  
+* **hb_lppSend()  ➜ ?**  
+* **hb_lppSendLen()  ➜ ?**  
+* **hb_lppSetLimit()  ➜ ?**  
 
-* **hb_inetConnect()  ➜ ?**
-* **hb_inetConnectIP()  ➜ ?**
-* **hb_inetCRLF()  ➜ ?**
-* **hb_inetDataReady()  ➜ ?**
-* **hb_inetDGram()  ➜ ?**
-* **hb_inetDGramBind()  ➜ ?**
-* **hb_inetDGramRecv()  ➜ ?**
-* **hb_inetDGramSend()  ➜ ?**
-* **hb_inetGetAlias()  ➜ ?**
-* **hb_inetGetHosts()  ➜ ?**
-* **hb_inetSetRcvBufSize()  ➜ ?**
-* **hb_inetSetSndBufSize()  ➜ ?**
+# **Other Function**
+
+* **hb_matherBlock()  ➜ ?**  
+* **hb_matherMode()  ➜ ?**  
+* **hb_MGetBounds()  ➜ ?**  
+* **hb_MilliSeconds()  ➜ ?**  
+* **hb_MMiddleDown()  ➜ ?**  
+* **hb_mutexQueueInfo()  ➜ ?**  
+* **hb_NToColor()  ➜ ?**  
+* **hb_OEMToANSI()  ➜ ?**  
+* **hb_PopupMenu()  ➜ ?**  
+* **hb_rddGetTempAlias()  ➜ ?**  
+* **hb_traceFile()  ➜ ?**  
+* **hb_traceFlush()  ➜ ?**  
+* **hb_traceLevel()  ➜ ?**  
+* **hb_traceLog()  ➜ ?**  
+* **hb_traceLogAt()  ➜ ?**  
+* **hb_traceLogLevel()  ➜ ?**  
+* **hb_traceMode()  ➜ ?**  
+* **hb_traceState()  ➜ ?**  
+* **hb_traceString()  ➜ ?**  
+* **hb_FAtEof()  ➜ ?**  
+* **hb_FGoBottom()  ➜ ?**  
+* **hb_FGoto()  ➜ ?**  
+* **hb_FGoTop()  ➜ ?**  
+* **hb_FInfo()  ➜ ?**  
+* **hb_FLastRec()  ➜ ?**  
+* **hb_FReadAndSkip()  ➜ ?**  
+* **hb_FReadLn()  ➜ ?**  
+* **hb_FRecNo()  ➜ ?**  
+* **hb_FSelect()  ➜ ?**  
+* **hb_FSkip()  ➜ ?**  
+* **hb_FUse()  ➜ ?**  
+
+# **Inet Function**
+* **hb_inetConnect()  ➜ ?**  
+* **hb_inetConnectIP()  ➜ ?**  
+* **hb_inetCRLF()  ➜ ?**  
+* **hb_inetDataReady()  ➜ ?**  
+* **hb_inetDGram()  ➜ ?**  
+* **hb_inetDGramBind()  ➜ ?**  
+* **hb_inetDGramRecv()  ➜ ?**  
+* **hb_inetDGramSend()  ➜ ?**  
+* **hb_inetGetAlias()  ➜ ?**  
+* **hb_inetGetHosts()  ➜ ?**  
+* **hb_inetSetRcvBufSize()  ➜ ?**  
+* **hb_inetSetSndBufSize()  ➜ ?**  
