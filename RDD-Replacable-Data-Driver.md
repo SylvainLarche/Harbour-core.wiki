@@ -1,3 +1,14 @@
+# **Missing RDD Function**  
+
+* **rddInfo()  ➜ ?**  
+* **rddList()  ➜ ?**  
+* **rddRegister()  ➜ ?**  
+* **RDDSYS()  ➜ ?**  
+* **rdd_Count()  ➜ ?**  
+* **rdd_Info()  ➜ ?**  
+* **rdd_Name()  ➜ ?**  
+
+
 # **Fast Text Search (HiPer-SEEK)** 
 
 * **hs_Add()  ➜ ?**  
