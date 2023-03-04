@@ -67,7 +67,7 @@ return if < cString > string is Alpha
 * **hb_i18n_SaveTable()  ➜ ?**
 * **hb_i18n_Set()  ➜ ?**  
 
-# **LPP Function**
+# **LPP Function (Length Prefil Protocol)**
 
 * **hb_lppCreate()  ➜ ?**  
 * **hb_lppDestroy()  ➜ ?**  
@@ -77,6 +77,34 @@ return if < cString > string is Alpha
 * **hb_lppSend()  ➜ ?**  
 * **hb_lppSendLen()  ➜ ?**  
 * **hb_lppSetLimit()  ➜ ?**  
+
+   hb_lppCreate( hSocket ) --> hLPP
+   hb_lppDestroy( hNSTP )
+    Destroys only LPP related structures. Socket remains open and
+    it is possible to continue data transfers using hb_socket*()
+    functions.
+    hb_lppError( hLPP ) --> nError
+    nError value is compatible with Harbour socket error API,
+    the only new error code (until now) is HB_LPP_ERROR_TOOLARGE
+    hb_lppSetLimit( hLPP, nLimit )
+    Sets size limit for receiving data. Sending 4 bytes containing
+    large 32-bit value makes receiving application to allocate a
+    large memory block for storage of data to be received. It is very
+    easy to crash  application (or system) using such protocol and
+    logic. hb_lppSetLimit() helps to protect against such attacks.
+    On hb_lppCreate() limit is set to 1024 bytes. This is enough
+    for server/client authentication. After successful
+    authentication server can increase size limit and large LPP
+    packets can be used.
+    hb_lppSend( hLPP, cBuf [, nTimeout = FOREVER ] ) --> lSuccess
+    hb_lppRecv( hLPP, @cBuf [, nTimeout = FOREVER ] ) --> lSuccess
+    hb_lppSendLen( hLPP ) --> nBytesSent
+    Useful for drawing progress bars, etc.
+    hb_lppRecvLen( hLPP ) --> nBytesReceived
+    Useful for drawing progress bars, etc.
+
+
+
 
 # **Other Function**
 
