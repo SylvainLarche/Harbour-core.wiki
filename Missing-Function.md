@@ -67,7 +67,7 @@ return if < cString > string is Alpha
 * **hb_i18n_SaveTable()  ➜ ?**
 * **hb_i18n_Set()  ➜ ?**  
 
-# **LPP Function (Length Prefil Protocol)**
+# **LPP Function (Length Prefix Protocol)**
 
 * **hb_lppCreate()  ➜ ?**  
 * **hb_lppDestroy()  ➜ ?**  
