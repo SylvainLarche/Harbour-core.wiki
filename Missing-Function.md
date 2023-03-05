@@ -1,6 +1,8 @@
 * **hb_AnsiToOem( _< cAnsiText >_ ) ➜ cOemText**  
-returns the name of day specified by <nDay>. Valid range [ 1 ... 7 ]. Returns empty string if <nDay> is out of valid range. RTE occurs if <nDay> is NIL (i.e. not passed).
-Worth noting that the returned value is identical to that of CDoW() but the later accepts a date value as parameter.
+returns the tranlated ANSI Text into OEM Text.
+
+* **hb_OEMToANSI( _< cOEMText >_ )  ➜ cANSIText**  
+returns the tranlated OEM Text into ANSI Text.
 
 * **hb_AsciiIsAlpha() ➜ lIsAlpha**  
 return if < cString > string is Alpha
@@ -115,18 +117,8 @@ return if < cString > string is Alpha
 * **hb_MMiddleDown()  ➜ ?**  
 * **hb_mutexQueueInfo()  ➜ ?**  
 * **hb_NToColor()  ➜ ?**  
-* **hb_OEMToANSI()  ➜ ?**  
 * **hb_PopupMenu()  ➜ ?**  
 * **hb_rddGetTempAlias()  ➜ ?**  
-* **hb_traceFile()  ➜ ?**  
-* **hb_traceFlush()  ➜ ?**  
-* **hb_traceLevel()  ➜ ?**  
-* **hb_traceLog()  ➜ ?**  
-* **hb_traceLogAt()  ➜ ?**  
-* **hb_traceLogLevel()  ➜ ?**  
-* **hb_traceMode()  ➜ ?**  
-* **hb_traceState()  ➜ ?**  
-* **hb_traceString()  ➜ ?**  
 * **hb_FAtEof()  ➜ ?**  
 * **hb_FGoBottom()  ➜ ?**  
 * **hb_FGoto()  ➜ ?**  
@@ -154,7 +146,7 @@ return if < cString > string is Alpha
 * **hb_inetSetRcvBufSize()  ➜ ?**  
 * **hb_inetSetSndBufSize()  ➜ ?**  
 
-# **Ord* Function**  
+# **Ord\* Function**  
 
 * **ordBagClear()  ➜ ?**  
 * **ordBagExt()  ➜ ?**  
@@ -163,3 +155,15 @@ return if < cString > string is Alpha
 * **ordFindRec()  ➜ ?**  
 * **ordFor()  ➜ ?**  
 * **ordScope()  ➜ ?**  
+
+# **Tracing Function**  
+
+* **hb_traceFile()  ➜ ?**  
+* **hb_traceFlush()  ➜ ?**  
+* **hb_traceLevel()  ➜ ?**  
+* **hb_traceLog()  ➜ ?**  
+* **hb_traceLogAt()  ➜ ?**  
+* **hb_traceLogLevel()  ➜ ?**  
+* **hb_traceMode()  ➜ ?**  
+* **hb_traceState()  ➜ ?**  
+* **hb_traceString()  ➜ ?**  
