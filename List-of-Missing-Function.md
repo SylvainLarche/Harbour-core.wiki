@@ -1,3 +1,5 @@
+# **Miscellaneous Function**  
+
 * **hb_AnsiToOem( _< cAnsiText >_ ) ➜ cOemText**  
 returns the tranlated ANSI Text into OEM Text.
 
